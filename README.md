@@ -1,1 +1,10 @@
-# 25331A05I6-Max-of-3-numbers-ternary-operator-
+#include <stdio.h>
+
+int main() {
+    int a, b, c, max;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a, &b, &c);
+    max = (a > b) ? ((a > c) ? a : c) : ((b > c) ?     b : c);
+    printf("Maximum number = %d", max);
+    return 0;
+}
