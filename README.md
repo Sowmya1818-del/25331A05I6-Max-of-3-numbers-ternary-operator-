@@ -6,5 +6,6 @@ int main() {
     scanf("%d %d %d", &a, &b, &c);
     max = (a > b) ? ((a > c) ? a : c) : ((b > c) ?     b : c);
     printf("Maximum number = %d", max);
+    printf("\n25331A05I6");
     return 0;
 }
